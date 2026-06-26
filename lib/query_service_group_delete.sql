@@ -1,0 +1,1 @@
+call frDeleteProductServiceGroup({{ServiceID}}, {{GroupID}});

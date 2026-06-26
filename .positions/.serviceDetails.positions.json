@@ -1,0 +1,1766 @@
+{
+  "breadcrumbs1": {
+    "row": 0.4,
+    "height": 0.6,
+    "width": 4
+  },
+  "button20": {
+    "container": "tabbedContainer2",
+    "rowGroup": "header",
+    "col": 11,
+    "height": 0.8,
+    "width": 1
+  },
+  "button21": {
+    "type": "stack",
+    "container": "group6",
+    "subcontainer": "00030",
+    "row": 7,
+    "col": 11,
+    "height": 1,
+    "width": 1,
+    "stackPosition": {
+      "object": {
+        "ordinal": 2,
+        "widthType": "fixed",
+        "width": 120,
+        "height": 40
+      }
+    }
+  },
+  "button23": {
+    "rowGroup": "footer",
+    "subcontainer": "modalRelatedItems",
+    "col": 6,
+    "height": 1,
+    "width": 2
+  },
+  "button31": {
+    "rowGroup": "footer",
+    "subcontainer": "modalQuestion",
+    "col": 6,
+    "height": 1,
+    "width": 2
+  },
+  "button34": {
+    "type": "stack",
+    "container": "container36",
+    "subcontainer": "dd089",
+    "height": 0.8,
+    "width": 2,
+    "stackPosition": {
+      "object": {
+        "ordinal": 1.5,
+        "widthType": "auto",
+        "width": 114,
+        "height": 60
+      }
+    }
+  },
+  "button35": {
+    "container": "containerRelatedIProducts4",
+    "rowGroup": "header",
+    "col": 10,
+    "height": 1,
+    "width": 2
+  },
+  "button36": {
+    "rowGroup": "footer",
+    "subcontainer": "modalQuestionAnswer",
+    "col": 6,
+    "height": 1
+  },
+  "button37": {
+    "container": "container37",
+    "rowGroup": "header",
+    "col": 10,
+    "height": 0.8,
+    "width": 2
+  },
+  "button38": {
+    "container": "containerQuestionManualList",
+    "rowGroup": "header",
+    "col": 10,
+    "height": 1,
+    "width": 2
+  },
+  "button39": {
+    "row": 8.2,
+    "height": 1,
+    "width": 2
+  },
+  "buttonSaveAnswer": {
+    "rowGroup": "footer",
+    "subcontainer": "modalQuestionAnswer",
+    "col": 3,
+    "height": 1
+  },
+  "buttonSaveQuestion": {
+    "rowGroup": "footer",
+    "subcontainer": "modalQuestion",
+    "col": 4,
+    "height": 1,
+    "width": 2
+  },
+  "buttonSaveRelatedItems": {
+    "rowGroup": "footer",
+    "subcontainer": "modalRelatedItems",
+    "col": 4,
+    "height": 1,
+    "width": 2
+  },
+  "checkboxGroupOptions": {
+    "type": "stack",
+    "container": "container14",
+    "subcontainer": "e3b44",
+    "row": 50.4,
+    "height": 2.4,
+    "stackPosition": {
+      "object": {
+        "ordinal": 13,
+        "widthType": "auto",
+        "width": 623,
+        "height": 96
+      }
+    }
+  },
+  "collapsibleToggleDescriptionPreview": {
+    "container": "containerDescriptionPreview",
+    "rowGroup": "header",
+    "col": 11,
+    "height": 0.8,
+    "width": 1
+  },
+  "collapsibleToggleQuestionPreview": {
+    "container": "containerQuestionPreview",
+    "rowGroup": "header",
+    "col": 11,
+    "height": 0.8,
+    "width": 1
+  },
+  "container14": {
+    "row": 7.4,
+    "height": 0.2,
+    "width": 12
+  },
+  "container16": {
+    "row": 9.8,
+    "height": 0.2,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 0,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "container22": {
+    "type": "stack",
+    "container": "container14",
+    "subcontainer": "e3b44",
+    "row": 60,
+    "height": 0.2,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 9,
+        "widthType": "fill",
+        "width": 1285,
+        "height": 8
+      }
+    }
+  },
+  "container23": {
+    "container": "container22",
+    "subcontainer": "e40c7",
+    "height": 0.2,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 0,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "container36": {
+    "subcontainer": "modalRelatedItems",
+    "row": 1,
+    "height": 0.2,
+    "width": 12
+  },
+  "container37": {
+    "subcontainer": "modalRelatedItems",
+    "row": 1.4,
+    "height": 0.2,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 0,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "container38": {
+    "subcontainer": "modalRelatedItems",
+    "row": 2.4,
+    "height": 0.2,
+    "width": 12
+  },
+  "container39": {
+    "subcontainer": "modalQuestion",
+    "row": 0,
+    "height": 0.2,
+    "width": 12
+  },
+  "container40": {
+    "subcontainer": "modalQuestion",
+    "row": 4.6,
+    "height": 0.2,
+    "width": 12
+  },
+  "containerDescriptionPreview": {
+    "container": "container22",
+    "subcontainer": "e40c7",
+    "row": 0.2,
+    "height": 1,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 1,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "containerGroupCategory": {
+    "container": "container37",
+    "subcontainer": "fa692",
+    "height": 0.2,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 1,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "containerLargeImage": {
+    "type": "stack",
+    "container": "stack3",
+    "subcontainer": "30ca6",
+    "row": 1,
+    "height": 1,
+    "width": 6,
+    "stackPosition": {
+      "object": {
+        "ordinal": 1,
+        "widthType": "fixed",
+        "width": 500,
+        "height": 152
+      }
+    }
+  },
+  "containerQuestionManualList": {
+    "subcontainer": "modalQuestion",
+    "row": 0.8,
+    "height": 0.2,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 0,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "containerQuestionPreview": {
+    "subcontainer": "modalQuestion",
+    "row": 2.4,
+    "height": 1,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 0,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "containerQuestionRange": {
+    "subcontainer": "modalQuestion",
+    "row": 1,
+    "height": 0.2,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 0,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "containerRelatedIProducts4": {
+    "subcontainer": "modalRelatedItems",
+    "row": 2,
+    "height": 0.2,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 0,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "containerRelatedIProducts5": {
+    "type": "stack",
+    "container": "container14",
+    "subcontainer": "e3b44",
+    "row": 49.4,
+    "height": 1,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 15,
+        "widthType": "fill",
+        "width": 1182,
+        "height": 40
+      }
+    }
+  },
+  "containerSmallImage": {
+    "type": "stack",
+    "container": "stack3",
+    "subcontainer": "30ca6",
+    "height": 1,
+    "width": 6,
+    "stackPosition": {
+      "object": {
+        "ordinal": 0,
+        "widthType": "fixed",
+        "width": 500,
+        "height": 152
+      }
+    }
+  },
+  "containerTitle14": {
+    "container": "container14",
+    "rowGroup": "header",
+    "height": 0.6,
+    "width": 12
+  },
+  "containerTitle25": {
+    "container": "container16",
+    "rowGroup": "header",
+    "height": 0.6,
+    "width": 12
+  },
+  "containerTitle28": {
+    "type": "stack",
+    "container": "containerLargeImage",
+    "rowGroup": "header",
+    "height": 0.6,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 0,
+        "widthType": "fixed",
+        "width": 500,
+        "height": 24
+      }
+    }
+  },
+  "containerTitle29": {
+    "type": "stack",
+    "container": "containerSmallImage",
+    "rowGroup": "header",
+    "height": 0.6,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 0,
+        "widthType": "fixed",
+        "width": 500,
+        "height": 24
+      }
+    }
+  },
+  "containerTitle31": {
+    "container": "container22",
+    "rowGroup": "header",
+    "height": 0.6,
+    "width": 12
+  },
+  "containerTitle32": {
+    "container": "container23",
+    "rowGroup": "header",
+    "height": 0.6,
+    "width": 12
+  },
+  "containerTitle50": {
+    "container": "container36",
+    "rowGroup": "header",
+    "height": 0.6,
+    "width": 12
+  },
+  "containerTitle51": {
+    "container": "container37",
+    "rowGroup": "header",
+    "height": 0.6,
+    "width": 6
+  },
+  "containerTitle52": {
+    "container": "containerGroupCategory",
+    "rowGroup": "header",
+    "height": 0.6,
+    "width": 12
+  },
+  "containerTitle53": {
+    "container": "containerRelatedIProducts4",
+    "rowGroup": "header",
+    "height": 1,
+    "width": 6
+  },
+  "containerTitle54": {
+    "container": "container38",
+    "rowGroup": "header",
+    "height": 0.6,
+    "width": 12
+  },
+  "containerTitle55": {
+    "container": "containerRelatedIProducts5",
+    "rowGroup": "header",
+    "height": 0.6,
+    "width": 12
+  },
+  "containerTitle56": {
+    "container": "container39",
+    "rowGroup": "header",
+    "height": 0.6,
+    "width": 12
+  },
+  "containerTitle57": {
+    "container": "containerQuestionManualList",
+    "rowGroup": "header",
+    "height": 0.6,
+    "width": 10
+  },
+  "containerTitle58": {
+    "container": "containerQuestionRange",
+    "rowGroup": "header",
+    "height": 0.6,
+    "width": 12
+  },
+  "containerTitle59": {
+    "container": "container40",
+    "rowGroup": "header",
+    "height": 0.6,
+    "width": 12
+  },
+  "fileLargeImage": {
+    "type": "stack",
+    "container": "containerLargeImage",
+    "subcontainer": "e40c7",
+    "row": 4.4,
+    "height": 2.4,
+    "width": 4,
+    "stackPosition": {
+      "object": {
+        "ordinal": 1,
+        "widthType": "fill",
+        "width": 340,
+        "height": 96
+      }
+    }
+  },
+  "fileSmallImage": {
+    "type": "stack",
+    "container": "containerSmallImage",
+    "subcontainer": "e40c7",
+    "row": 6.4,
+    "height": 2.4,
+    "width": 4,
+    "stackPosition": {
+      "object": {
+        "ordinal": 1,
+        "widthType": "fill",
+        "width": 340,
+        "height": 96
+      }
+    }
+  },
+  "group6": {
+    "row": 3.2,
+    "height": 3.8,
+    "width": 12
+  },
+  "imageLarge": {
+    "type": "stack",
+    "container": "containerLargeImage",
+    "subcontainer": "e40c7",
+    "height": 0.6,
+    "stackPosition": {
+      "object": {
+        "ordinal": 0,
+        "widthType": "fill",
+        "width": 100,
+        "height": 96
+      }
+    }
+  },
+  "imageSmall": {
+    "type": "stack",
+    "container": "containerSmallImage",
+    "subcontainer": "e40c7",
+    "row": 2,
+    "height": 0.6,
+    "stackPosition": {
+      "object": {
+        "ordinal": 0,
+        "widthType": "fill",
+        "width": -10,
+        "height": 96
+      }
+    }
+  },
+  "isRequiredIServiceGroup": {
+    "type": "stack",
+    "container": "container38",
+    "subcontainer": "dd089",
+    "row": 0.2,
+    "height": 0.8,
+    "width": 6,
+    "stackPosition": {
+      "object": {
+        "ordinal": 0,
+        "widthType": "fixed",
+        "width": 350,
+        "height": 32
+      }
+    }
+  },
+  "isRequiredQuestion": {
+    "type": "stack",
+    "container": "container40",
+    "subcontainer": "dd089",
+    "row": 0.2,
+    "height": 0.8,
+    "width": 6,
+    "stackPosition": {
+      "object": {
+        "ordinal": 0,
+        "widthType": "fixed",
+        "width": 350,
+        "height": 32
+      }
+    }
+  },
+  "link9": {
+    "type": "stack",
+    "container": "container16",
+    "subcontainer": "e40c7",
+    "height": 0.6,
+    "width": 2,
+    "stackPosition": {
+      "object": {
+        "ordinal": 0,
+        "widthType": "fixed",
+        "width": 222,
+        "height": 24
+      }
+    }
+  },
+  "mainmenu2": {
+    "height": 0.4,
+    "width": 12
+  },
+  "modalCloseButton1": {
+    "rowGroup": "header",
+    "subcontainer": "modalRelatedItems",
+    "col": 11,
+    "height": 1,
+    "width": 1
+  },
+  "modalCloseButton3": {
+    "rowGroup": "header",
+    "subcontainer": "modalQuestion",
+    "col": 9,
+    "height": 1
+  },
+  "modalCloseButton5": {
+    "rowGroup": "header",
+    "subcontainer": "modalQuestionAnswer",
+    "col": 10,
+    "height": 1,
+    "width": 2
+  },
+  "modalTitle1": {
+    "rowGroup": "header",
+    "subcontainer": "modalRelatedItems",
+    "height": 0.6,
+    "width": 11
+  },
+  "modalTitle2": {
+    "rowGroup": "header",
+    "subcontainer": "modalQuestion",
+    "height": 0.6,
+    "width": 9
+  },
+  "modalTitle4": {
+    "rowGroup": "header",
+    "subcontainer": "modalQuestionAnswer",
+    "height": 0.6,
+    "width": 10
+  },
+  "progressCircle1": {
+    "type": "stack",
+    "container": "containerSmallImage",
+    "rowGroup": "footer",
+    "height": 1,
+    "width": 1,
+    "stackPosition": {
+      "object": {
+        "ordinal": -9,
+        "widthType": "fixed",
+        "width": 75,
+        "height": 80
+      }
+    }
+  },
+  "progressCircle2": {
+    "type": "stack",
+    "container": "containerLargeImage",
+    "rowGroup": "footer",
+    "height": 1,
+    "width": 1,
+    "stackPosition": {
+      "object": {
+        "ordinal": -4.5,
+        "widthType": "fixed",
+        "width": 75,
+        "height": 80
+      }
+    }
+  },
+  "radioBrand": {
+    "type": "stack",
+    "container": "container14",
+    "subcontainer": "e3b44",
+    "row": 2.2,
+    "height": 2.4,
+    "width": 6,
+    "stackPosition": {
+      "object": {
+        "ordinal": 0,
+        "widthType": "fill",
+        "width": 652,
+        "height": 48
+      }
+    }
+  },
+  "richTextDescription": {
+    "container": "tabbedContainerDescription",
+    "subcontainer": "19e29",
+    "height": 8,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 0,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "richTextQuestionHelpText": {
+    "container": "tabbedContainerDescription2",
+    "subcontainer": "19e29",
+    "height": 5.4,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 0,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "segmentAnswerPrice": {
+    "subcontainer": "modalQuestionAnswer",
+    "row": 1.6,
+    "height": 0.8,
+    "width": 12
+  },
+  "segmentRelatedTypeCategoryGroup": {
+    "subcontainer": "modalRelatedItems",
+    "row": 0,
+    "height": 0.8,
+    "width": 8
+  },
+  "segmentRequiresGroups": {
+    "type": "stack",
+    "container": "container14",
+    "subcontainer": "e3b44",
+    "row": 59.2,
+    "height": 0.8,
+    "width": 5,
+    "stackPosition": {
+      "object": {
+        "ordinal": 11,
+        "widthType": "fixed",
+        "width": 500,
+        "height": 32
+      }
+    }
+  },
+  "segmentServiceType": {
+    "type": "stack",
+    "container": "container14",
+    "subcontainer": "e3b44",
+    "row": 1.4,
+    "height": 0.8,
+    "width": 4,
+    "stackPosition": {
+      "object": {
+        "ordinal": 4,
+        "widthType": "fill",
+        "width": 1033,
+        "height": 56
+      }
+    }
+  },
+  "select3": {
+    "container": "containerGroupCategory",
+    "subcontainer": "fa692",
+    "col": 3,
+    "height": 0.2,
+    "width": 9,
+    "stackPosition": {
+      "object": {
+        "ordinal": 1,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "selectAnswerDependentQuestion": {
+    "subcontainer": "modalQuestionAnswer",
+    "row": 1.2,
+    "height": 0.2,
+    "width": 12
+  },
+  "selectAnswerGroup": {
+    "subcontainer": "modalQuestionAnswer",
+    "row": 0.8,
+    "height": 0.2,
+    "width": 12
+  },
+  "selectAnswerService": {
+    "subcontainer": "modalQuestionAnswer",
+    "row": 0.4,
+    "height": 0.2,
+    "width": 12
+  },
+  "selectCategory": {
+    "subcontainer": "modalRelatedItems",
+    "row": 1.6,
+    "height": 0.2,
+    "width": 12
+  },
+  "selectIncrement": {
+    "container": "containerQuestionRange",
+    "subcontainer": "dd089",
+    "row": 2.6,
+    "col": 7,
+    "height": 0.2,
+    "width": 5,
+    "stackPosition": {
+      "object": {
+        "ordinal": 1,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "selectItemsGroup": {
+    "type": "stack",
+    "container": "container36",
+    "subcontainer": "dd089",
+    "row": 1.6,
+    "height": 0.2,
+    "width": 4,
+    "stackPosition": {
+      "object": {
+        "ordinal": 0,
+        "widthType": "fill",
+        "width": 232,
+        "height": 64
+      }
+    }
+  },
+  "selectMaxValue": {
+    "container": "containerQuestionRange",
+    "subcontainer": "dd089",
+    "row": 1.4,
+    "col": 7,
+    "height": 0.2,
+    "width": 5,
+    "stackPosition": {
+      "object": {
+        "ordinal": 11,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "selectMinValue": {
+    "container": "containerQuestionRange",
+    "subcontainer": "dd089",
+    "row": 0.2,
+    "col": 7,
+    "height": 0.2,
+    "width": 5,
+    "stackPosition": {
+      "object": {
+        "ordinal": 12,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "selectOverrideFeature": {
+    "container": "containerRelatedIProducts5",
+    "subcontainer": "dd089",
+    "height": 0.2,
+    "width": 6
+  },
+  "selectQuestionType": {
+    "subcontainer": "modalQuestion",
+    "row": 0.4,
+    "height": 0.2,
+    "width": 12
+  },
+  "selectServiceType": {
+    "type": "stack",
+    "container": "container14",
+    "subcontainer": "e3b44",
+    "row": 51,
+    "height": 0.2,
+    "width": 4,
+    "stackPosition": {
+      "object": {
+        "ordinal": 5,
+        "widthType": "fixed",
+        "width": 500,
+        "height": 64
+      }
+    }
+  },
+  "spacer11": {
+    "row": 7.6,
+    "height": 0.6,
+    "width": 12
+  },
+  "spacer17": {
+    "subcontainer": "modalRelatedItems",
+    "row": 1.2,
+    "height": 0.2,
+    "width": 12
+  },
+  "spacer18": {
+    "subcontainer": "modalRelatedItems",
+    "row": 0.8,
+    "height": 0.2,
+    "width": 12
+  },
+  "spacer19": {
+    "subcontainer": "modalRelatedItems",
+    "row": 2.2,
+    "height": 0.2,
+    "width": 12
+  },
+  "spacer20": {
+    "subcontainer": "modalQuestionAnswer",
+    "row": 0.2,
+    "height": 0.2,
+    "width": 12
+  },
+  "spacer21": {
+    "subcontainer": "modalQuestionAnswer",
+    "row": 1,
+    "height": 0.2,
+    "width": 12
+  },
+  "spacer24": {
+    "subcontainer": "modalRelatedItems",
+    "row": 1.8,
+    "height": 0.2,
+    "width": 12
+  },
+  "spacer26": {
+    "subcontainer": "modalQuestionAnswer",
+    "row": 0.6,
+    "height": 0.2,
+    "width": 12
+  },
+  "spacer27": {
+    "subcontainer": "modalQuestionAnswer",
+    "row": 1.4,
+    "height": 0.2,
+    "width": 12
+  },
+  "spacer28": {
+    "subcontainer": "modalQuestion",
+    "row": 0.2,
+    "height": 0.2,
+    "width": 12
+  },
+  "spacer29": {
+    "subcontainer": "modalQuestion",
+    "row": 0.6,
+    "height": 0.2,
+    "width": 12
+  },
+  "spacer30": {
+    "subcontainer": "modalQuestion",
+    "row": 1.2,
+    "height": 0.2,
+    "width": 12
+  },
+  "spacer31": {
+    "subcontainer": "modalQuestion",
+    "row": 4.4,
+    "height": 0.2,
+    "width": 12
+  },
+  "spacer32": {
+    "container": "containerQuestionRange",
+    "subcontainer": "dd089",
+    "row": 2.4,
+    "height": 0.2,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 8,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "spacer33": {
+    "container": "containerQuestionRange",
+    "subcontainer": "dd089",
+    "row": 1.2,
+    "height": 0.2,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 7,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "spacer34": {
+    "container": "containerQuestionRange",
+    "subcontainer": "dd089",
+    "height": 0.2,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 6,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "spacer35": {
+    "row": 9.2,
+    "height": 0.6,
+    "width": 12
+  },
+  "spacer36": {
+    "container": "containerQuestionRange",
+    "subcontainer": "dd089",
+    "row": 3.6,
+    "height": 0.2,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 5,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "spacer39": {
+    "row": 2.6,
+    "height": 0.4,
+    "width": 12
+  },
+  "spacer9": {
+    "row": 7,
+    "height": 0.4,
+    "width": 12
+  },
+  "stack1": {
+    "type": "stack",
+    "container": "container14",
+    "subcontainer": "e3b44",
+    "row": 51.2,
+    "height": 3.8,
+    "width": 6,
+    "stackPosition": {
+      "object": {
+        "ordinal": 3,
+        "widthType": "fill",
+        "width": 1311,
+        "height": 152
+      }
+    }
+  },
+  "stack2": {
+    "type": "stack",
+    "container": "container14",
+    "subcontainer": "e3b44",
+    "row": 55.4,
+    "height": 3.8,
+    "width": 6,
+    "stackPosition": {
+      "object": {
+        "ordinal": 14,
+        "widthType": "fill",
+        "width": 1311,
+        "height": 152
+      }
+    }
+  },
+  "stack3": {
+    "type": "stack",
+    "container": "container14",
+    "subcontainer": "e3b44",
+    "row": 16.4,
+    "height": 3.8,
+    "width": 6,
+    "stackPosition": {
+      "object": {
+        "ordinal": 7,
+        "widthType": "fill",
+        "width": 1253,
+        "height": 152
+      }
+    }
+  },
+  "tabbedContainer2": {
+    "type": "stack",
+    "container": "container14",
+    "subcontainer": "e3b44",
+    "row": 48.2,
+    "height": 1,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 12,
+        "widthType": "fill",
+        "width": 935,
+        "height": 791
+      }
+    }
+  },
+  "tabbedContainerDescription": {
+    "type": "stack",
+    "container": "container14",
+    "subcontainer": "e3b44",
+    "row": 60.2,
+    "height": 1,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 10,
+        "widthType": "fill",
+        "width": 1477,
+        "height": 8
+      }
+    }
+  },
+  "tabbedContainerDescription2": {
+    "subcontainer": "modalQuestion",
+    "row": 3.4,
+    "height": 1,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 0,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "table14": {
+    "container": "tabbedContainer2",
+    "subcontainer": "694b4",
+    "row": 0,
+    "height": 1,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 0,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "table17": {
+    "container": "tabbedContainer2",
+    "subcontainer": "417bc",
+    "height": 1,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 2,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "table19": {
+    "container": "tabbedContainer2",
+    "subcontainer": "48305",
+    "height": 1,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 1,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "table24": {
+    "container": "containerRelatedIProducts4",
+    "subcontainer": "dd089",
+    "height": 1,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 0,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "table25": {
+    "container": "containerQuestionManualList",
+    "subcontainer": "dd089",
+    "row": 0.2,
+    "height": 1,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 0,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "tableGroupItems": {
+    "container": "container37",
+    "subcontainer": "fa692",
+    "row": 0.2,
+    "height": 1,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 0,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "tabs2": {
+    "container": "tabbedContainer2",
+    "rowGroup": "header",
+    "row": 0,
+    "height": 1,
+    "width": 8
+  },
+  "tabs3": {
+    "container": "tabbedContainerDescription",
+    "rowGroup": "header",
+    "height": 0.6,
+    "width": 12
+  },
+  "tabsQuestionHelpText": {
+    "container": "tabbedContainerDescription2",
+    "rowGroup": "header",
+    "height": 0.6,
+    "width": 12
+  },
+  "text1": {
+    "type": "stack",
+    "container": "group6",
+    "subcontainer": "00030",
+    "row": 7,
+    "height": 0.6,
+    "width": 9,
+    "stackPosition": {
+      "object": {
+        "ordinal": 0,
+        "widthType": "auto",
+        "width": "100px",
+        "height": 24
+      }
+    }
+  },
+  "text18": {
+    "type": "stack",
+    "container": "container16",
+    "subcontainer": "e40c7",
+    "row": 0.6,
+    "height": 0.6,
+    "stackPosition": {
+      "object": {
+        "ordinal": 1,
+        "widthType": "fill",
+        "width": 333,
+        "height": 24
+      }
+    }
+  },
+  "text21": {
+    "container": "containerDescriptionPreview",
+    "subcontainer": "e40c7",
+    "height": 0.6,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 0,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "text28": {
+    "container": "containerGroupCategory",
+    "subcontainer": "fa692",
+    "height": 1,
+    "width": 2,
+    "stackPosition": {
+      "object": {
+        "ordinal": 0,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "text30": {
+    "container": "containerQuestionRange",
+    "subcontainer": "dd089",
+    "row": 0.2,
+    "col": 6,
+    "height": 1,
+    "width": 1,
+    "stackPosition": {
+      "object": {
+        "ordinal": 13,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "text31": {
+    "container": "containerQuestionRange",
+    "subcontainer": "dd089",
+    "row": 1.4,
+    "col": 6,
+    "height": 1,
+    "width": 1,
+    "stackPosition": {
+      "object": {
+        "ordinal": 10,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "text32": {
+    "container": "containerQuestionRange",
+    "subcontainer": "dd089",
+    "row": 2.6,
+    "col": 6,
+    "height": 1,
+    "width": 1,
+    "stackPosition": {
+      "object": {
+        "ordinal": 2,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "text33": {
+    "container": "containerQuestionPreview",
+    "subcontainer": "5da5b",
+    "height": 0.6,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 0,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "text34": {
+    "container": "tabbedContainerDescription",
+    "subcontainer": "a45e6",
+    "height": 0.6,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 2,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "text35": {
+    "container": "tabbedContainerDescription2",
+    "subcontainer": "a45e6",
+    "height": 0.6,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 2,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "text38": {
+    "container": "containerLargeImage",
+    "rowGroup": "footer",
+    "col": 1,
+    "height": 1,
+    "width": 11
+  },
+  "text39": {
+    "type": "stack",
+    "container": "containerSmallImage",
+    "rowGroup": "footer",
+    "col": 1,
+    "height": 1,
+    "width": 11,
+    "stackPosition": {
+      "object": {
+        "ordinal": 0,
+        "widthType": "fixed",
+        "width": 966,
+        "height": 24
+      }
+    }
+  },
+  "textAnswer": {
+    "subcontainer": "modalQuestionAnswer",
+    "height": 0.2,
+    "width": 12
+  },
+  "textAvailableStates": {
+    "type": "stack",
+    "container": "stack2",
+    "subcontainer": "f2bdb",
+    "row": 0.2,
+    "height": 0.2,
+    "width": 4,
+    "stackPosition": {
+      "object": {
+        "ordinal": 0,
+        "widthType": "auto",
+        "width": 430,
+        "height": 64
+      }
+    }
+  },
+  "textCost": {
+    "type": "stack",
+    "container": "stack1",
+    "subcontainer": "f2bdb",
+    "row": 3.6,
+    "height": 0.2,
+    "width": 4,
+    "stackPosition": {
+      "object": {
+        "ordinal": 0,
+        "widthType": "fixed",
+        "width": 300,
+        "height": 64
+      }
+    }
+  },
+  "textDescription": {
+    "container": "container23",
+    "subcontainer": "e40c7",
+    "height": 1,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 0,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "textDiscountPrice": {
+    "type": "stack",
+    "container": "stack1",
+    "subcontainer": "f2bdb",
+    "row": 4,
+    "height": 0.2,
+    "width": 4,
+    "stackPosition": {
+      "object": {
+        "ordinal": 2,
+        "widthType": "fixed",
+        "width": 250,
+        "height": 64
+      }
+    }
+  },
+  "textDiscountWarning": {
+    "type": "stack",
+    "container": "stack1",
+    "subcontainer": "f2bdb",
+    "height": 0.6,
+    "stackPosition": {
+      "object": {
+        "ordinal": 4,
+        "widthType": "fill",
+        "width": 339,
+        "height": 39
+      }
+    }
+  },
+  "textDocument": {
+    "type": "stack",
+    "container": "container14",
+    "subcontainer": "e3b44",
+    "row": 49.2,
+    "height": 0.2,
+    "width": 4,
+    "stackPosition": {
+      "object": {
+        "ordinal": 6,
+        "widthType": "fixed",
+        "width": 500,
+        "height": 64
+      }
+    }
+  },
+  "textExtraShippingDays": {
+    "type": "stack",
+    "container": "stack2",
+    "subcontainer": "f2bdb",
+    "row": 0.4,
+    "height": 0.2,
+    "width": 4,
+    "stackPosition": {
+      "object": {
+        "ordinal": 1,
+        "widthType": "fixed",
+        "width": 300,
+        "height": 64
+      }
+    }
+  },
+  "textHTMLDescription": {
+    "container": "tabbedContainerDescription",
+    "subcontainer": "e5330",
+    "height": 1,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 1,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "textHTMLQuestionHelpText": {
+    "container": "tabbedContainerDescription2",
+    "subcontainer": "e5330",
+    "height": 1,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 1,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "textIncrement": {
+    "container": "containerQuestionRange",
+    "subcontainer": "dd089",
+    "row": 2.6,
+    "height": 0.2,
+    "width": 6,
+    "stackPosition": {
+      "object": {
+        "ordinal": 3,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "textMaxValue": {
+    "container": "containerQuestionRange",
+    "subcontainer": "dd089",
+    "row": 1.4,
+    "height": 0.2,
+    "width": 6,
+    "stackPosition": {
+      "object": {
+        "ordinal": 9,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "textMfrID": {
+    "type": "stack",
+    "container": "group6",
+    "subcontainer": "00030",
+    "row": 7.6,
+    "height": 0.6,
+    "width": 8,
+    "stackPosition": {
+      "object": {
+        "ordinal": 1,
+        "widthType": "fill",
+        "width": "100px",
+        "height": 24
+      }
+    }
+  },
+  "textMinValue": {
+    "container": "containerQuestionRange",
+    "subcontainer": "dd089",
+    "row": 0.2,
+    "height": 0.2,
+    "width": 6,
+    "stackPosition": {
+      "object": {
+        "ordinal": 0,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "textPrice": {
+    "type": "stack",
+    "container": "stack1",
+    "subcontainer": "f2bdb",
+    "row": 3.8,
+    "height": 0.2,
+    "width": 4,
+    "stackPosition": {
+      "object": {
+        "ordinal": 1,
+        "widthType": "fixed",
+        "width": 200,
+        "height": 64
+      }
+    }
+  },
+  "textQuestionHelpText": {
+    "subcontainer": "modalQuestion",
+    "row": 1.4,
+    "height": 1,
+    "width": 12
+  },
+  "textQuestionSortOrder": {
+    "type": "stack",
+    "container": "container40",
+    "subcontainer": "dd089",
+    "col": 4,
+    "height": 0.2,
+    "width": 4,
+    "stackPosition": {
+      "object": {
+        "ordinal": 2,
+        "widthType": "fixed",
+        "width": 220,
+        "height": 64
+      }
+    }
+  },
+  "textQuestionTtile": {
+    "type": "stack",
+    "container": "container39",
+    "subcontainer": "dd089",
+    "height": 0.2,
+    "width": 4,
+    "stackPosition": {
+      "object": {
+        "ordinal": 0,
+        "widthType": "fill",
+        "width": 584,
+        "height": 64
+      }
+    }
+  },
+  "textQuestionUOM": {
+    "container": "containerQuestionRange",
+    "subcontainer": "dd089",
+    "row": 3.8,
+    "height": 0.2,
+    "width": 6,
+    "stackPosition": {
+      "object": {
+        "ordinal": 4,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "textReferenceCode": {
+    "type": "stack",
+    "container": "container14",
+    "subcontainer": "e3b44",
+    "row": 55.2,
+    "height": 0.2,
+    "width": 4,
+    "stackPosition": {
+      "object": {
+        "ordinal": 2,
+        "widthType": "fixed",
+        "width": 500,
+        "height": 64
+      }
+    }
+  },
+  "textSearchGroupItem": {
+    "container": "container37",
+    "rowGroup": "header",
+    "col": 7,
+    "height": 0.2
+  },
+  "textSearchServiceGroupItem": {
+    "container": "containerRelatedIProducts4",
+    "rowGroup": "header",
+    "col": 7,
+    "height": 0.2
+  },
+  "textSearchServicetem": {
+    "container": "tabbedContainer2",
+    "rowGroup": "header",
+    "row": 0,
+    "col": 9,
+    "height": 0.2,
+    "width": 2
+  },
+  "textServiceGroupSortOrder": {
+    "type": "stack",
+    "container": "container38",
+    "subcontainer": "dd089",
+    "col": 4,
+    "height": 0.2,
+    "width": 4,
+    "stackPosition": {
+      "object": {
+        "ordinal": 2,
+        "widthType": "auto",
+        "width": 34,
+        "height": 64
+      }
+    }
+  },
+  "textServiceName": {
+    "type": "stack",
+    "container": "container14",
+    "subcontainer": "e3b44",
+    "row": 55,
+    "height": 0.2,
+    "width": 4,
+    "stackPosition": {
+      "object": {
+        "ordinal": 1,
+        "widthType": "fixed",
+        "width": 500,
+        "height": 64
+      }
+    }
+  },
+  "textSortOrder": {
+    "type": "stack",
+    "container": "stack2",
+    "subcontainer": "f2bdb",
+    "row": 0.6,
+    "height": 0.2,
+    "width": 4,
+    "stackPosition": {
+      "object": {
+        "ordinal": 2,
+        "widthType": "fixed",
+        "width": 200,
+        "height": 40
+      }
+    }
+  },
+  "toggleDescriptionPreview": {
+    "container": "containerDescriptionPreview",
+    "rowGroup": "header",
+    "height": 0.8,
+    "width": 11
+  },
+  "toggleQuestionPreview": {
+    "container": "containerQuestionPreview",
+    "rowGroup": "header",
+    "height": 0.8,
+    "width": 11
+  }
+}

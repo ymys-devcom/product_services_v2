@@ -1,0 +1,810 @@
+{
+  "button26": {
+    "container": "containerRelatedIProducts2",
+    "rowGroup": "header",
+    "row": 0,
+    "col": 10,
+    "height": 1,
+    "width": 2
+  },
+  "button28": {
+    "rowGroup": "footer",
+    "subcontainer": "modalGroupDetails",
+    "col": 6,
+    "height": 1,
+    "width": 2
+  },
+  "button32": {
+    "rowGroup": "footer",
+    "subcontainer": "modalAddItem",
+    "col": 6,
+    "height": 1
+  },
+  "button33": {
+    "container": "containerRelatedIProducts3",
+    "rowGroup": "header",
+    "row": 0.8,
+    "col": 10,
+    "height": 1,
+    "width": 2
+  },
+  "button40": {
+    "rowGroup": "footer",
+    "subcontainer": "modalAddItemBulk",
+    "col": 6,
+    "height": 1
+  },
+  "button41": {
+    "rowGroup": "footer",
+    "subcontainer": "modalConfirm",
+    "col": 6,
+    "height": 1
+  },
+  "button42": {
+    "rowGroup": "footer",
+    "subcontainer": "modalBulkAddGroups",
+    "col": 6,
+    "height": 1
+  },
+  "button45": {
+    "type": "stack",
+    "container": "group3",
+    "subcontainer": "00030",
+    "row": 3.8,
+    "col": 4,
+    "height": 1,
+    "width": 2,
+    "stackPosition": {
+      "object": {
+        "ordinal": 1,
+        "widthType": "fixed",
+        "width": 120,
+        "height": 40
+      }
+    }
+  },
+  "button46": {
+    "type": "stack",
+    "container": "group3",
+    "subcontainer": "00030",
+    "row": 3.8,
+    "col": 6,
+    "height": 1,
+    "width": 2,
+    "stackPosition": {
+      "object": {
+        "ordinal": 0,
+        "widthType": "fixed",
+        "width": 120,
+        "height": 40
+      }
+    }
+  },
+  "button48": {
+    "rowGroup": "footer",
+    "subcontainer": "modalGroupServices",
+    "col": 6,
+    "height": 1
+  },
+  "button49": {
+    "type": "stack",
+    "container": "group5",
+    "subcontainer": "00030",
+    "col": 10,
+    "height": 1,
+    "width": 2,
+    "stackPosition": {
+      "object": {
+        "ordinal": 1,
+        "widthType": "fill",
+        "width": 100,
+        "height": 40
+      }
+    }
+  },
+  "buttonAddItem": {
+    "rowGroup": "footer",
+    "subcontainer": "modalAddItem",
+    "col": 3,
+    "height": 1
+  },
+  "buttonAddItem2": {
+    "rowGroup": "footer",
+    "subcontainer": "modalAddItemBulk",
+    "col": 3,
+    "height": 1
+  },
+  "buttonAddItem3": {
+    "rowGroup": "footer",
+    "subcontainer": "modalConfirm",
+    "col": 3,
+    "height": 1
+  },
+  "buttonAddItem4": {
+    "rowGroup": "footer",
+    "subcontainer": "modalBulkAddGroups",
+    "col": 3,
+    "height": 1
+  },
+  "buttonSaveGroup": {
+    "rowGroup": "footer",
+    "subcontainer": "modalGroupDetails",
+    "col": 4,
+    "height": 1,
+    "width": 2
+  },
+  "buttonSaveServices": {
+    "rowGroup": "footer",
+    "subcontainer": "modalGroupServices",
+    "col": 3,
+    "height": 1
+  },
+  "container41": {
+    "subcontainer": "modalAddItemBulk",
+    "height": 0.2,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 0,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "container42": {
+    "subcontainer": "modalBulkAddGroups",
+    "row": 0,
+    "height": 0.2,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 0,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "containerAssociatedService": {
+    "subcontainer": "modalGroupServices",
+    "row": 3.8,
+    "height": 1,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 0,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "containerRelatedIProducts2": {
+    "subcontainer": "modalGroupDetails",
+    "row": 0.8,
+    "height": 1,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 0,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "containerRelatedIProducts3": {
+    "subcontainer": "modalGroupDetails",
+    "row": 2,
+    "height": 1,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 0,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "containerTitle40": {
+    "container": "containerRelatedIProducts2",
+    "rowGroup": "header",
+    "row": 0,
+    "height": 0.6,
+    "width": 6
+  },
+  "containerTitle49": {
+    "container": "containerRelatedIProducts3",
+    "rowGroup": "header",
+    "row": 0.2,
+    "height": 0.6,
+    "width": 12
+  },
+  "containerTitle60": {
+    "container": "container41",
+    "rowGroup": "header",
+    "height": 0.6,
+    "width": 12
+  },
+  "containerTitle61": {
+    "container": "container42",
+    "rowGroup": "header",
+    "height": 0.6,
+    "width": 12
+  },
+  "containerTitle63": {
+    "type": "stack",
+    "container": "group4",
+    "subcontainer": "00030",
+    "row": 3.8,
+    "height": 0.6,
+    "width": 7,
+    "stackPosition": {
+      "object": {
+        "ordinal": 1,
+        "widthType": "auto",
+        "width": 406,
+        "height": 24
+      }
+    }
+  },
+  "containerTitle64": {
+    "type": "stack",
+    "container": "group4",
+    "subcontainer": "00030",
+    "row": 4.4,
+    "height": 0.6,
+    "width": 7,
+    "stackPosition": {
+      "object": {
+        "ordinal": 0,
+        "widthType": "auto",
+        "width": 406,
+        "height": 24
+      }
+    }
+  },
+  "fileBulkAdd": {
+    "container": "container41",
+    "subcontainer": "f08b7",
+    "row": 0.6,
+    "height": 2.4,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 8,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "fileBulkAddGroups": {
+    "type": "stack",
+    "container": "group1",
+    "subcontainer": "00030",
+    "row": 34,
+    "height": 2.4,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 1,
+        "widthType": "fill",
+        "width": "100px",
+        "height": 96
+      }
+    }
+  },
+  "group1": {
+    "type": "stack",
+    "container": "container42",
+    "subcontainer": "f08b7",
+    "height": 3.8,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 0,
+        "widthType": "fill",
+        "width": 536,
+        "height": 32
+      }
+    }
+  },
+  "group3": {
+    "rowGroup": "footer",
+    "subcontainer": "modalDeleteGroupConfirm",
+    "row": 0.2,
+    "height": 3.8,
+    "width": 12
+  },
+  "group4": {
+    "subcontainer": "modalGroupServices",
+    "height": 3.8,
+    "width": 12
+  },
+  "group5": {
+    "container": "containerAssociatedService",
+    "rowGroup": "header",
+    "height": 3.8,
+    "width": 12
+  },
+  "groupFilter": {
+    "type": "stack",
+    "container": "container42",
+    "subcontainer": "f08b7",
+    "row": 33.8,
+    "height": 0.2,
+    "width": 4,
+    "stackPosition": {
+      "object": {
+        "ordinal": 3,
+        "widthType": "fill",
+        "width": 178.66666666666666,
+        "height": 64
+      }
+    }
+  },
+  "isRequiredItem": {
+    "subcontainer": "modalAddItem",
+    "row": 1.2,
+    "height": 0.8,
+    "width": 5
+  },
+  "isRequiredItemBulk": {
+    "container": "container41",
+    "subcontainer": "f08b7",
+    "row": 5,
+    "height": 0.8,
+    "width": 5,
+    "stackPosition": {
+      "object": {
+        "ordinal": 5,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "link11": {
+    "container": "container41",
+    "subcontainer": "f08b7",
+    "row": 0,
+    "height": 0.6,
+    "width": 4,
+    "stackPosition": {
+      "object": {
+        "ordinal": 6,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "link12": {
+    "rowGroup": "footer",
+    "subcontainer": "modalAddItem",
+    "row": 0.2,
+    "height": 0.6,
+    "width": 2
+  },
+  "link13": {
+    "type": "stack",
+    "container": "group1",
+    "subcontainer": "00030",
+    "row": 3.8,
+    "height": 0.6,
+    "width": 4,
+    "stackPosition": {
+      "object": {
+        "ordinal": 0,
+        "widthType": "fill",
+        "width": "100px",
+        "height": 24
+      }
+    }
+  },
+  "modalCloseButton10": {
+    "rowGroup": "header",
+    "subcontainer": "modalGroupServices",
+    "col": 9,
+    "height": 1
+  },
+  "modalCloseButton2": {
+    "rowGroup": "header",
+    "subcontainer": "modalGroupDetails",
+    "col": 10,
+    "height": 1,
+    "width": 2
+  },
+  "modalCloseButton4": {
+    "rowGroup": "header",
+    "subcontainer": "modalAddItem",
+    "col": 9,
+    "height": 1
+  },
+  "modalCloseButton6": {
+    "rowGroup": "header",
+    "subcontainer": "modalAddItemBulk",
+    "col": 9,
+    "height": 1
+  },
+  "modalCloseButton7": {
+    "rowGroup": "header",
+    "subcontainer": "modalConfirm",
+    "col": 9,
+    "height": 1
+  },
+  "modalCloseButton8": {
+    "rowGroup": "header",
+    "subcontainer": "modalBulkAddGroups",
+    "col": 9,
+    "height": 1
+  },
+  "modalCloseButton9": {
+    "rowGroup": "header",
+    "subcontainer": "modalDeleteGroupConfirm",
+    "col": 9,
+    "height": 1
+  },
+  "modalTitle3": {
+    "rowGroup": "header",
+    "subcontainer": "modalAddItem",
+    "height": 0.6,
+    "width": 9
+  },
+  "modalTitle5": {
+    "rowGroup": "header",
+    "subcontainer": "modalAddItemBulk",
+    "height": 0.6,
+    "width": 9
+  },
+  "modalTitle6": {
+    "rowGroup": "header",
+    "subcontainer": "modalConfirm",
+    "height": 0.6,
+    "width": 9
+  },
+  "modalTitle7": {
+    "rowGroup": "header",
+    "subcontainer": "modalBulkAddGroups",
+    "height": 0.6,
+    "width": 9
+  },
+  "modalTitle8": {
+    "rowGroup": "header",
+    "subcontainer": "modalDeleteGroupConfirm",
+    "height": 0.6,
+    "width": 9
+  },
+  "modalTitle9": {
+    "rowGroup": "header",
+    "subcontainer": "modalGroupServices",
+    "height": 0.6,
+    "width": 9
+  },
+  "selectGroupOverrideFeature": {
+    "container": "containerRelatedIProducts3",
+    "rowGroup": "header",
+    "row": 0.8,
+    "height": 0.2,
+    "width": 10
+  },
+  "selectItemTable": {
+    "subcontainer": "modalAddItem",
+    "row": 0,
+    "col": 9,
+    "height": 0.2
+  },
+  "selectServices": {
+    "type": "stack",
+    "container": "group5",
+    "subcontainer": "00030",
+    "height": 0.2,
+    "width": 10,
+    "stackPosition": {
+      "object": {
+        "ordinal": 0,
+        "widthType": "fixed",
+        "width": 420,
+        "height": 8
+      }
+    }
+  },
+  "selectedGroupsList": {
+    "type": "stack",
+    "container": "container42",
+    "subcontainer": "f08b7",
+    "row": 4.4,
+    "height": 29.4,
+    "width": 8,
+    "stackPosition": {
+      "object": {
+        "ordinal": 4,
+        "widthType": "fill",
+        "width": 357.3333333333333,
+        "height": 160
+      }
+    }
+  },
+  "spacer12": {
+    "subcontainer": "modalAddItem",
+    "row": 0.8,
+    "height": 0.2,
+    "width": 12
+  },
+  "spacer13": {
+    "subcontainer": "modalGroupDetails",
+    "row": 0.6,
+    "height": 0.2,
+    "width": 12
+  },
+  "spacer14": {
+    "subcontainer": "modalGroupDetails",
+    "row": 1.8,
+    "height": 0.2,
+    "width": 12
+  },
+  "spacer15": {
+    "subcontainer": "modalGroupDetails",
+    "row": 3,
+    "height": 0.2,
+    "width": 12
+  },
+  "spacer16": {
+    "subcontainer": "modalGroupDetails",
+    "row": 0.2,
+    "height": 0.2,
+    "width": 12
+  },
+  "spacer37": {
+    "container": "container41",
+    "subcontainer": "f08b7",
+    "row": 3.6,
+    "height": 0.2,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 2,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "spacer38": {
+    "container": "container41",
+    "subcontainer": "f08b7",
+    "row": 4.8,
+    "height": 0.2,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 3,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "table21": {
+    "container": "containerRelatedIProducts2",
+    "subcontainer": "dd089",
+    "height": 1,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 0,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "table23": {
+    "container": "containerRelatedIProducts3",
+    "subcontainer": "dd089",
+    "height": 1,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 0,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "table26": {
+    "container": "containerAssociatedService",
+    "subcontainer": "dd089",
+    "row": 0,
+    "height": 1,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 0,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "text36": {
+    "container": "container41",
+    "subcontainer": "f08b7",
+    "row": 3,
+    "col": 4,
+    "height": 0.6,
+    "width": 4,
+    "stackPosition": {
+      "object": {
+        "ordinal": 7,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "text37": {
+    "subcontainer": "modalConfirm",
+    "height": 0.6,
+    "width": 12
+  },
+  "text40": {
+    "type": "stack",
+    "container": "container42",
+    "subcontainer": "f08b7",
+    "row": 36.4,
+    "col": 4,
+    "height": 0.6,
+    "width": 4,
+    "stackPosition": {
+      "object": {
+        "ordinal": 1,
+        "widthType": "fill",
+        "width": 179,
+        "height": 24
+      }
+    }
+  },
+  "textAreaPYBulk": {
+    "container": "container41",
+    "subcontainer": "f08b7",
+    "row": 3.8,
+    "height": 1,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 1,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "textAreaPYBulkGroups": {
+    "type": "stack",
+    "container": "container42",
+    "subcontainer": "f08b7",
+    "row": 37,
+    "height": 1,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 2,
+        "widthType": "fill",
+        "width": 536,
+        "height": 80
+      }
+    }
+  },
+  "textDeleteConfirmation": {
+    "subcontainer": "modalDeleteGroupConfirm",
+    "height": 0.6,
+    "width": 12
+  },
+  "textGroupItemSortOrder": {
+    "subcontainer": "modalAddItem",
+    "row": 1,
+    "height": 0.2,
+    "width": 5
+  },
+  "textGroupName": {
+    "subcontainer": "modalGroupDetails",
+    "height": 0.2,
+    "width": 12
+  },
+  "textInternalGroupName": {
+    "subcontainer": "modalGroupDetails",
+    "row": 0.4,
+    "height": 0.2,
+    "width": 12
+  },
+  "textItemID": {
+    "subcontainer": "modalAddItem",
+    "row": 0,
+    "col": 5,
+    "height": 0.2,
+    "width": 4
+  },
+  "textItemNotFound": {
+    "subcontainer": "modalAddItem",
+    "row": 0.2,
+    "height": 0.6,
+    "width": 12
+  },
+  "textItemPY": {
+    "subcontainer": "modalAddItem",
+    "height": 0.2,
+    "width": 5
+  },
+  "textItemPrice": {
+    "subcontainer": "modalAddItem",
+    "row": 1,
+    "col": 7,
+    "height": 0.2,
+    "width": 5
+  },
+  "textItemPriceBulk": {
+    "container": "container41",
+    "subcontainer": "f08b7",
+    "row": 5,
+    "col": 7,
+    "height": 0.2,
+    "width": 5,
+    "stackPosition": {
+      "object": {
+        "ordinal": 4,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "textItemsNotAdded": {
+    "container": "container41",
+    "subcontainer": "f08b7",
+    "row": 5.8,
+    "height": 0.6,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 0,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "textItemsNotAddedGroups": {
+    "type": "stack",
+    "container": "container42",
+    "subcontainer": "f08b7",
+    "row": 38,
+    "height": 0.6,
+    "width": 2,
+    "stackPosition": {
+      "object": {
+        "ordinal": 5,
+        "widthType": "fill",
+        "width": 515,
+        "height": 24
+      }
+    }
+  },
+  "textSearchGroupItemEdit": {
+    "container": "containerRelatedIProducts2",
+    "rowGroup": "header",
+    "row": 0,
+    "col": 7,
+    "height": 0.2
+  },
+  "title1": {
+    "rowGroup": "header",
+    "subcontainer": "modalGroupDetails",
+    "height": 0.6,
+    "width": 10
+  }
+}

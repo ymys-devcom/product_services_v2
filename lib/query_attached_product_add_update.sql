@@ -1,0 +1,1 @@
+call frAddOrUpdateServiceAttachedProduct({{ServiceID}}, {{ItemID}}, {{ItemTable}}, {{Price}}, {{IsMandatory}})

@@ -1,0 +1,21 @@
+call frUpdateProductService(
+    {{ServiceID}},
+    {{Name}},
+    {{Description}},
+    {{Reference}},
+    {{ApplicableProducts}},
+    {{LargeImage}},
+    {{SmallImage}},
+    {{Cost}},
+    {{Price}},
+    {{DiscountPrice}},
+    {{BrandCode}},
+    {{SortOrder}},
+    {{RelatedProductsImperative}},
+    {{IsCouponAllowed}},
+    {{ServiceTypeId}},
+    {{IsCommentAllowed}},
+    {{ForAllStates}},
+    {{ServiceHandlingTime}},
+    {{LastChangeUser}})
+  

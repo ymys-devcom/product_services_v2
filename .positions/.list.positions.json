@@ -1,0 +1,205 @@
+{
+  "button43": {
+    "type": "stack",
+    "container": "group2",
+    "subcontainer": "00030",
+    "col": 11,
+    "height": 1,
+    "width": 1,
+    "stackPosition": {
+      "object": {
+        "ordinal": 2,
+        "widthType": "fixed",
+        "width": 120,
+        "height": 40
+      }
+    }
+  },
+  "button44": {
+    "type": "stack",
+    "container": "group2",
+    "subcontainer": "00030",
+    "col": 9,
+    "height": 1,
+    "width": 2,
+    "stackPosition": {
+      "object": {
+        "ordinal": 1,
+        "widthType": "fixed",
+        "width": 200,
+        "height": 40
+      }
+    }
+  },
+  "container3": {
+    "row": 0.4,
+    "height": 1,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 0,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "containerTitle3": {
+    "type": "stack",
+    "container": "container3",
+    "rowGroup": "header",
+    "row": 0.6,
+    "height": 0.6,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 0,
+        "widthType": "fill",
+        "width": 1188,
+        "height": 40
+      }
+    }
+  },
+  "group2": {
+    "type": "stack",
+    "container": "tabbedContainer3",
+    "rowGroup": "header",
+    "height": 3.8,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 0,
+        "widthType": "fixed",
+        "width": 1275,
+        "height": 40
+      }
+    }
+  },
+  "groupsTable": {
+    "type": "stack",
+    "container": "tabbedContainer3",
+    "subcontainer": "00031",
+    "row": 0.2,
+    "height": 1,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 3,
+        "widthType": "fill",
+        "width": 1275,
+        "height": 624
+      }
+    }
+  },
+  "mainmenu1": {
+    "height": 0.4,
+    "width": 12
+  },
+  "queueTable": {
+    "type": "stack",
+    "container": "tabbedContainer3",
+    "subcontainer": "00030",
+    "row": 0.2,
+    "height": 1,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 1,
+        "widthType": "fill",
+        "width": 1275,
+        "height": 784
+      }
+    }
+  },
+  "quickSearch": {
+    "type": "stack",
+    "container": "tabbedContainer3",
+    "subcontainer": "00030",
+    "height": 1,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 0,
+        "widthType": "fill",
+        "width": 1275,
+        "height": 40
+      }
+    }
+  },
+  "quickSearchGroups": {
+    "type": "stack",
+    "container": "tabbedContainer3",
+    "subcontainer": "00031",
+    "height": 0.2,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 2,
+        "widthType": "fill",
+        "width": 1275,
+        "height": 40
+      }
+    }
+  },
+  "spacer1": {
+    "type": "stack",
+    "container": "container3",
+    "rowGroup": "header",
+    "height": 0.6,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 0,
+        "widthType": "fill",
+        "width": 1296,
+        "height": 24
+      }
+    }
+  },
+  "spacer2": {
+    "type": "stack",
+    "container": "container3",
+    "rowGroup": "header",
+    "row": 1.2,
+    "height": 0.6,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 0,
+        "widthType": "fill",
+        "width": 1296,
+        "height": 24
+      }
+    }
+  },
+  "tabbedContainer3": {
+    "type": "stack",
+    "container": "container3",
+    "subcontainer": "9da2e",
+    "height": 0.2,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 0,
+        "widthType": "fill",
+        "width": 1296,
+        "height": 904
+      }
+    }
+  },
+  "tabsServieOrGroup": {
+    "type": "stack",
+    "container": "group2",
+    "subcontainer": "00030",
+    "height": 1,
+    "width": 9,
+    "stackPosition": {
+      "object": {
+        "ordinal": 0,
+        "widthType": "fill",
+        "width": 951.75,
+        "height": 40
+      }
+    }
+  }
+}
